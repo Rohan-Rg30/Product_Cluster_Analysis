@@ -112,9 +112,18 @@ jupyter notebook Product_Cluster_Analysis.ipynb
 
 ---
 
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome. Feel free to check the [issues page](https://github.com/Rohan_Rg30/Predicting_Hotel_Reservation_Cancellations/issues) or open a pull request.
+
+## 📜 License
+
+**© Spinnaker Analytics**. All rights reserved.
+This project was assigned by Spinnaker Analytics and is the property of Spinnaker Analytics. It is shared publicly on GitHub for portfolio/demonstration purposes only. No part of this code, dataset pipeline, or documentation may be copied, redistributed, or used commercially without written permission from Spinnaker Analytics.
+
 ## 🙋 Author
 
-**Rohan Gaikwad**  
-*Date: 23/02/2026*
+**Rohan Gaikwad — Data Scientist** - [LinkedIn](https://www.linkedin.com/in/rohan-gaikwad-8b1976418)
 
-<p align="center">⭐ If you found this analysis insightful, consider giving the repository a star!</p>
+---
+<p align="center">⭐ If you found this project useful, consider giving it a star!</p>
